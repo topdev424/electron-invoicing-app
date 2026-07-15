@@ -11,7 +11,7 @@
 - Run "npm install" to install dependencies.
 - Run "npm run electron". 
 
-![Create Invoice](https://github.com/andrewkorot/Offline_Invoicing/blob/master/screenshots/create_invoice.png)
+![Create Invoice](https://github.com/tngoman/Offline_Invoicing/blob/master/screenshots/create_invoice.png)
 
 ![Invoice List](https://github.com/tngoman/Offline_Invoicing/blob/master/screenshots/invoices.png)
 
